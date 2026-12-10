@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="projeto spotify.css"> 
+    <title>Projeto Interface</title>
+</head>
+
+<body>
+    <div class="container">
+
+        <aside class="menu">
+            <h2>Atlas Music</h2>
+
+            <ul>
+                <li>Início</li>
+                <li>Buscar</li>
+                <li>Bibliotecas</li>
+                <li>Favoritas</li>
+            </ul>           
+            <button id="abrirConfiguracoes" class="botao-config">
+            ⚙ Configurações
+            </button>             
+        </aside>
+
+        <main class="conteudo">
+            <div class="card">
+                <img src="imagens/imagemmusica1.jpg" alt="Capa de Eu me Lembro">
+                <h3>Eu me Lembro</h3>
+                <p>Clarice Falcão</p>
+            </div>
+
+            <div class="card">
+                <img src="imagens/imagemmusica2.jpg" alt="Capa de Jontex">
+                <h3>Jontex</h3>
+                <p>MC menor RF, DJ GUIZIN DA SERRA</p>
+            </div>
+
+            <div class="card">
+                <img src="imagens/imagemmusica3.jpg" alt="Capa de Fica">
+                <h3>Fica</h3>
+                <p>ANAVITORIA, Matheus e Kauan</p>
+            </div>
+
+            <div class="card">
+                <img src="imagens/imagemmusica4.jpg" alt="Capa de Música 4">
+                <h3>Eu vou ser rico</h3>
+                <p>Teto</p>
+            </div>
+
+            <div class="card">
+                <img src="imagens/imagemmusica5.jpg" alt="Capa de Música 5">
+                <h3>Chamego Meu</h3>
+                <p>ANAVITORIA</p>
+            </div>
+
+            <div class="card">
+                <img src="imagens/imagemmusica6.jpg" alt="Capa de Música 6">
+                <h3>Até o Sol Raiar</h3>
+                <p>MC Hariel</p>
+            </div>
+        </main>
+
+    </div>
+
+    <div class="config-overlay" id="configOverlay">
+        <div class="config-painel">
+            <button id="fecharConfiguracoes" class="fechar-config">
+                &times;
+            </button>
+
+            <h2>Configurações</h2>
+            <p>Personalize sua experiência no Atlas Music.</p>
+
+            <div class="config-opcoes">
+
+    <h3>Aparência</h3>
+    <p>Escolha a cor principal do Atlas Music.</p>
+
+    <div class="temas">
+
+        <button class="tema-btn" data-escolha="roxo">
+            <span class="cor-tema roxo"></span>
+            Roxo
+        </button>
+
+        <button class="tema-btn" data-escolha="azul">
+            <span class="cor-tema azul"></span>
+            Azul
+        </button>
+
+        <button class="tema-btn" data-escolha="amarelo">
+            <span class="cor-tema amarelo"></span>
+            Amarelo
+        </button>
+
+    </div>
+
+                <h3>Animações</h3>
+                <p>Em breve: controle os efeitos visuais.</p>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
